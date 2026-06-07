@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-style, sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --color-primary-red: #D50000;
+  --color-hover-red: #FF2A2A;
+  --color-bg-main: #050505;
+  --color-bg-secondary: #090909;
+  --color-bg-card: #0F0F0F;
+  --color-text-white: #FFFFFF;
+  --color-text-secondary: #AAAAAA;
+}
+
+body {
+  background-color: #050505;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+}
+
+.glass-nav {
+  background: rgba(19, 19, 19, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.btn-primary {
+  background-color: #D50000;
+  color: white;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #FF1E1E;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(213, 0, 0, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #FF2A2A;
+  color: #FF2A2A;
+  transform: translateY(-2px);
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card-hover:hover {
+  border-color: #FF2A2A;
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 42, 42, 0.1);
+}
+
+.icon-container {
+  background: #2B0707;
+  border: 1px solid rgba(255, 77, 77, 0.15);
+  box-shadow: 0 0 8px rgba(255, 77, 77, 0.3);
+}
+
+.hero-bg {
+  background-image: linear-gradient(to right, rgba(5, 5, 5, 0.95) 0%, rgba(5, 5, 5, 0.45) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDNT6bODS0r_f8z6Lef1OD2eNtbqoxPbK0z-PSnipzfn4ClO3Yx7w4dEDW-nUvRcbq5Y0OArkk_RFjs0h1ZeZwESv2NyogE3CttzmJjVAX4jC9PxSz4WzGz4Vj4769lRyKT4rhucdFhFSrTR-omi1GSTo6yK6KO6_ZOqUBsLZSC7Tf4CESzc--mW7ULL42Yc3B4lAM6T6014uy9lx9AuzwTizMJjH89BWgDSPhbbtzj22z_qIdIgiiJy0r7YAv8vAIyvD-lABhDkM');
+  background-size: cover;
+  background-position: center;
+}
