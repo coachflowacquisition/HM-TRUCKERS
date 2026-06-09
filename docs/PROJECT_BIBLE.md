@@ -5,8 +5,8 @@
 
 ## Project Metadata
 - **Project Name:** HM Truckers Admin & Landing
-- **Live URL:** [https://hm-truckers.vercel.app/](https://hm-truckers.vercel.app/)
-- **Admin URL:** [https://hm-truckers.vercel.app/admin](https://hm-truckers.vercel.app/admin)
+- **Live URL:** [https://hmtruckers.vercel.app/](https://hmtruckers.vercel.app/)
+- **Admin URL:** [https://hmtruckers.vercel.app/admin](https://hmtruckers.vercel.app/admin)
 - **Repository:** `https://github.com/coachflowacquisition/HM-TRUCKERS.git`
 - **Active Production Source Branch:** `main`
 - **Vercel Project ID:** `prj_gMHcceHrzcbwpOrm1Wgy5xLBkUug`

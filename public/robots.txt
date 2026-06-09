@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hm-truckers.vercel.app/sitemap.xml
+Sitemap: https://hmtruckers.vercel.app/sitemap.xml
