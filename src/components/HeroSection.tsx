@@ -65,6 +65,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
               href="#contact"
               onClick={(e) => handleScroll('contact', e)}
               className="btn-primary px-6 md:px-8 py-3 md:py-4 rounded-lg text-sm md:text-base font-bold font-poppins text-center inline-block"
+              aria-label="Get a free consultation for truck dispatching and logistics consulting services"
             >
               Get Free Consultation
             </a>
@@ -72,6 +73,7 @@ export default function HeroSection({ settings }: HeroSectionProps) {
               href="#contact"
               onClick={(e) => handleScroll('contact', e)}
               className="btn-secondary px-6 md:px-8 py-3 md:py-4 rounded-lg text-sm md:text-base font-bold font-poppins text-center inline-block"
+              aria-label="Become a dispatch client to move loads nationwide"
             >
               Become A Dispatch Client
             </a>

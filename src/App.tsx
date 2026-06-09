@@ -53,20 +53,22 @@ export default function App() {
       {/* 1. Header Navigation */}
       <Header settings={settings} />
       
-      {/* 2. Hero Presentation */}
-      <HeroSection settings={settings} />
-      
-      {/* 3. Trucks Types Dispatch Section */}
-      <TruckTypesSection />
-      
-      {/* 4. Core Services Section */}
-      <ServicesSection />
-      
-      {/* 5. Client Testimonials Section */}
-      <TestimonialsSection />
-      
-      {/* 6. Lead Submission Form Section */}
-      <ContactSection />
+      <main>
+        {/* 2. Hero Presentation */}
+        <HeroSection settings={settings} />
+        
+        {/* 3. Trucks Types Dispatch Section */}
+        <TruckTypesSection />
+        
+        {/* 4. Core Services Section */}
+        <ServicesSection />
+        
+        {/* 5. Client Testimonials Section */}
+        <TestimonialsSection />
+        
+        {/* 6. Lead Submission Form Section */}
+        <ContactSection />
+      </main>
       
       {/* 7. Compliant Clean Footer */}
       <Footer settings={settings} />

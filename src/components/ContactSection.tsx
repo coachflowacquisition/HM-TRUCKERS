@@ -134,6 +134,7 @@ export default function ContactSection() {
                 className="w-full bg-[#FF1E1E] text-white py-4 rounded-[15px] font-bold text-base hover:bg-white hover:text-[#D50000] transition-all duration-300 transform hover:-translate-y-1 shadow-lg cursor-pointer font-poppins text-center"
                 type="submit"
                 disabled={status === 'submitting'}
+                aria-label="Submit inquiry form to contact HM Truckers"
               >
                 {status === 'submitting' ? 'Submitting...' : 'Submit Inquiry'}
               </button>

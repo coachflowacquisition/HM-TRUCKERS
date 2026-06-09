@@ -14,8 +14,8 @@ export default function Header({ settings }: { settings?: any }) {
   };
 
   return (
-    <nav className="glass-nav sticky top-0 w-full z-[1000] border-b border-white/5 shadow-md">
-      <div className="flex justify-between items-center h-20 px-4 md:px-8 max-w-[1300px] mx-auto">
+    <header className="glass-nav sticky top-0 w-full z-[1000] border-b border-white/5 shadow-md">
+      <nav className="flex justify-between items-center h-20 px-4 md:px-8 max-w-[1300px] mx-auto" aria-label="Main Navigation">
         {/* Logo and branding */}
         <div className="flex items-center gap-3 md:gap-4">
           <div className="w-10 h-10 bg-[#D50000] rounded-full flex items-center justify-center text-white text-lg font-black tracking-tighter">
@@ -89,7 +89,7 @@ export default function Header({ settings }: { settings?: any }) {
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
-      </div>
+      </nav>
 
       {/* Mobile Menu side drawer / dropdown */}
       {isOpen && (
@@ -138,6 +138,6 @@ export default function Header({ settings }: { settings?: any }) {
           </a>
         </div>
       )}
-    </nav>
+    </header>
   );
 }
